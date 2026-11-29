@@ -48,3 +48,7 @@ sherpa-onnx/test_audio.wav
 # GPU sub-library build output
 gpu/EIFGENs/
 Clib/*.o
+
+# Snapshots written to the working folder by app_check/speech_studio_check.e
+speech_studio.png
+speech_studio_start.png
